@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Татьяна — Реконструкция волос</title>
+    <style>
+        :root {
+            --bg: #f6f5f2;
+            --surface: #ffffff;
+            --text: #1c1c1a;
+            --muted: #6e6d68;
+            --line: #e2e0d8;
+            --accent: #2c2c29;
+            --accent-hover: #454540;
+            --tag-bg: #eceae3;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 40px 20px 70px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 580px; margin: 0 auto; }
+
+        /* Шапка */
+        header {
+            padding-bottom: 36px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 40px;
+        }
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 12px;
+            display: block;
+        }
+        h1 {
+            font-size: 36px;
+            font-weight: 400;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 15px;
+            max-width: 440px;
+            font-weight: 400;
+        }
+
+        /* Заголовки секций */
+        .section-label {
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin: 44px 0 20px;
+            display: block;
+        }
+
+        /* Услуги и прайс */
+        .service-block {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--line);
+        }
+        .service-block:first-of-type { padding-top: 0; }
+        .service-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .service-title {
+            font-size: 19px;
+            font-weight: 500;
+            letter-spacing: -0.2px;
+        }
+        .duration {
+            font-size: 12px;
+            color: var(--text);
+            background: var(--tag-bg);
+            padding: 3px 10px;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+        .service-desc {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+        .price-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 14px;
+        }
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+        .price-dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted var(--line);
+            margin: 0 10px;
+        }
+        .price-val {
+            font-weight: 500;
+            font-variant-numeric: tabular-nums;
+        }
+        .note {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 12px;
+        }
+
+        /* Галерея работ */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .gallery img {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            border-radius: 4px;
+            background-color: var(--tag-bg);
+            display: block;
+        }
+
+        /* Преимущества */
+        .principles {
+            list-style: none;
+            font-size: 14px;
+        }
+        .principles li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--line);
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+        .principles li::before {
+            content: "—";
+            color: var(--muted);
+        }
+
+        /* Кнопки связи */
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 44px;
+        }
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 16px 24px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            transition: background 0.2s, border-color 0.2s;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: #ffffff;
+        }
+        .btn-primary:hover { background: var(--accent-hover); }
+        .btn-secondary {
+            background: transparent;
+            color: var(--text);
+            border: 1px solid var(--line);
+        }
+        .btn-secondary:hover { border-color: var(--text); }
+
+        footer {
+            margin-top: 48px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="eyebrow">Реконструкция волос</span>
+            <h1>Татьяна</h1>
+            <p class="subtitle">Естественная гладкость, здоровый блеск и дисциплина волос без ежедневной укладки.</p>
+        </header>
+
+        <span class="section-label">Услуги и стоимость</span>
+
+        <div class="service-block">
+            <div class="service-top">
+                <h2 class="service-title">Холодное восстановление</h2>
+                <span class="duration">1 месяц</span>
+            </div>
+            <p class="service-desc">Молекулярная реконструкция повреждённых и осветлённых волос без высоких температур.</p>
+            <div class="price-list">
+                <div class="price-row"><span>25–30 см</span><span class="price-dots"></span><span class="price-val">40 BYN</span></div>
+                <div class="price-row"><span>35–45 см</span><span class="price-dots"></span><span class="price-val">55 BYN</span></div>
+                <div class="price-row"><span>65 см и более</span><span class="price-dots"></span><span class="price-val">80+ BYN</span></div>
+            </div>
+            <p class="note">Возможна доплата за густоту волос</p>
+        </div>
+
+        <div class="service-block">
+            <div class="service-top">
+                <h2 class="service-title">Кератиновое выпрямление / Ботокс</h2>
+                <span class="duration">4–6 месяцев</span>
+            </div>
+            <p class="service-desc">Выпрямление завитка или глубокое питание, устранение пушистости, плотность и глянцевый блеск.</p>
+            <div class="price-list">
+                <div class="price-row"><span>25–30 см</span><span class="price-dots"></span><span class="price-val">70 BYN</span></div>
+                <div class="price-row"><span>35–45 см</span><span class="price-dots"></span><span class="price-val">100 BYN</span></div>
+                <div class="price-row"><span>65 см и более</span><span class="price-dots"></span><span class="price-val">130+ BYN</span></div>
+            </div>
+            <p class="note">Возможна доплата за густоту волос</p>
+        </div>
+
+        <div class="service-block">
+            <div class="service-top">
+                <h2 class="service-title">Комплексная реконструкция</h2>
+                <span class="duration">3–6 месяцев</span>
+            </div>
+            <p class="service-desc">Многоступенчатое восстановление структуры волоса изнутри с последующим запечатыванием.</p>
+            <div class="price-list">
+                <div class="price-row"><span>25–30 см</span><span class="price-dots"></span><span class="price-val">90 BYN</span></div>
+                <div class="price-row"><span>35–45 см</span><span class="price-dots"></span><span class="price-val">120 BYN</span></div>
+                <div class="price-row"><span>65 см и более</span><span class="price-dots"></span><span class="price-val">150+ BYN</span></div>
+            </div>
+            <p class="note">Возможна доплата за густоту волос</p>
+        </div>
+
+        <span class="section-label">Работы</span>
+        <div class="gallery">
+            <img src="work1.jpg" alt="Работа 1">
+            <img src="work2.jpg" alt="Работа 2">
+            <img src="work3.jpg" alt="Работа 3">
+            <img src="work4.jpg" alt="Работа 4">
+        </div>
+
+        <span class="section-label">Подход к работе</span>
+        <ul class="principles">
+            <li>Индивидуальный подбор состава после диагностики состояния волос</li>
+            <li>Работа только на проверенных качественных составах</li>
+            <li>Смывание состава сразу — вы видите итоговый результат в кресле</li>
+        </ul>
+
+        <div class="actions">
+            <a href="https://t.me" class="btn btn-primary" target="_blank">Записаться в Telegram</a>
+            <a href="https://instagram.com" class="btn btn-secondary" target="_blank">Смотреть профиль в Instagram</a>
+        </div>
+
+        <footer>
+            <p>Бесплатная консультация и расчёт точной стоимости по фото ваших волос в Telegram.</p>
+        </footer>
+    </div>
+</body>
+</html>
